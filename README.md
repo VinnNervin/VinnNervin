@@ -5,13 +5,14 @@
 <table>
   <tr>
     <td>
-      <img src="./char.jpg" width="400">
+      <img src="./char.jpg" width="200">
     </td>
     <td>
    <div data-importer="techs" align="left">
-   <p data-importer="text" align="left"><b>Hello there! I'm Charles</b>, <br>A Fulltime Fullstack Developer and also a undergraduate student. 
+   <p data-importer="text" align="left"><b>Hello there! I'm Charles</b> <br>A Fulltime Fullstack Developer and also a undergraduate student. 
    <br> 📍 Medan, Indonesia.</p>
 
+<!-- main skill -->
    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/typescript/typescript-original.svg" height="30" alt="typescript logo"  />
   <img width="12" />
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nodejs/nodejs-original.svg" height="30" alt="nodejs logo"  />
@@ -26,26 +27,23 @@
   <img width="12" />
   <img src="https://cdn.simpleicons.org/android/3DDC84" height="30" alt="android logo"  />
   <img width="12" />
-  <img src="https://cdn.simpleicons.org/tailwindcss/06B6D4" height="30" alt="tailwindcss logo"  /></div>
+  <img src="https://cdn.simpleicons.org/tailwindcss/06B6D4" height="30" alt="tailwindcss logo"  />
+  
+<!-- social media -->
+  <br>
+  <div data-importer="socials" align="left">
+  <a href="https://instagram.com/charles.lin12" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/static/v1?message=Instagram&logo=instagram&label=&color=E4405F&logoColor=white&labelColor=&style=for-the-badge" height="35" alt="Instagram" /></a>
+  <a href="mailto:charleslin437@gmail.com"><img src="https://img.shields.io/static/v1?message=Gmail&logo=gmail&label=&color=D14836&logoColor=white&labelColor=&style=for-the-badge" height="35" alt="Gmail" /></a>
+  <a href="https://linkedin.com/in/charles-lin-20321a329" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/static/v1?message=LinkedIn&logo=linkedin&label=&color=0077B5&logoColor=white&labelColor=&style=for-the-badge" height="35" alt="LinkedIn" /></a>
+</div>
+
+  </div>
     </td>
   </tr>
 </table>
 
-###
-
-<br clear="both">
-<br>
-<div data-importer="socials" align="center">
-  <img src="https://img.shields.io/static/v1?message=Instagram&logo=instagram&label=&color=E4405F&logoColor=white&labelColor=&style=for-the-badge" height="35" alt="instagram logo"  />
-  <img src="https://img.shields.io/static/v1?message=Gmail&logo=gmail&label=&color=D14836&logoColor=white&labelColor=&style=for-the-badge" height="35" alt="gmail logo"  />
-  <img src="https://img.shields.io/static/v1?message=LinkedIn&logo=linkedin&label=&color=0077B5&logoColor=white&labelColor=&style=for-the-badge" height="35" alt="linkedin logo"  />
-</div>
-
-###
-
 ---
 
-<br>
 <br>
 
 <div data-importer="border">
@@ -121,8 +119,11 @@
 
 ---
 
-<br>
 <br clear="both">
+<div data-importer="border">
+  <img style="100%" src="https://capsule-render.vercel.app/api?type=soft&height=80&section=header&reversal=false&text=Activity&fontSize=43&fontColor=FFFFFF&fontAlign=12&fontAlignY=50&stroke=FFFFFF&strokeWidth=150&descSize=20&descAlign=50&descAlignY=50&textBg=true&theme=gruvbox"  />
+</div>
+<br>
 <picture >
   <source media="(prefers-color-scheme: dark)" srcset="https://spotify-recently-played.jeffreyca.workers.dev/svg?user=31y7yl5i4pzjivyyo2iwcxe5rbwm&amp;theme=dark&amp;width=490&amp;time=0" />
   <source media="(prefers-color-scheme: light)" srcset="https://spotify-recently-played.jeffreyca.workers.dev/svg?user=31y7yl5i4pzjivyyo2iwcxe5rbwm&amp;theme=light&amp;width=490&amp;time=0" />
@@ -130,6 +131,7 @@
 </picture>
 
 ###
+
 ---
 
 <img data-importer="snake" src="https://raw.githubusercontent.com/VinnNervin/VinnNervin/snake-output/snake.svg" alt="Snake animation" />
