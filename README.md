@@ -3,11 +3,7 @@
 <img src='./bg.png' alt='bg' width='100%' />
 
 <table>
-  <tr>
-    <td>
-      <img src="./char.jpg" width="200">
-    </td>
-    <td>
+
    <div data-importer="techs" align="left">
    <p data-importer="text" align="left"><b>Hello there! I'm Charles</b> <br>A Fulltime Fullstack Developer and also a undergraduate student. 
    <br> 📍 Medan, Indonesia.</p>
@@ -28,7 +24,8 @@
   <img src="https://cdn.simpleicons.org/android/3DDC84" height="30" alt="android logo"  />
   <img width="12" />
   <img src="https://cdn.simpleicons.org/tailwindcss/06B6D4" height="30" alt="tailwindcss logo"  />
-  
+
+  <br />
 <!-- social media -->
   <br>
   <div data-importer="socials" align="left">
@@ -38,8 +35,7 @@
 </div>
 
   </div>
-    </td>
-  </tr>
+
 </table>
 
 ---
